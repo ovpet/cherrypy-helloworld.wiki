@@ -6,3 +6,5 @@
 * github   - https://github.com/cherrypy/cherrypy
 * wiki     - https://github.com/cherrypy/cherrypy/wiki/CherryPySpec
 * tutorial - https://docs.cherrypy.org/en/latest/tutorials.html
+## Python
+* [Python для начинающих](https://github.com/mraza007/Python-for-beginners)
