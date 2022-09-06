@@ -6,3 +6,6 @@
 
 ***
 * [Перевод NetHack'овских шпаргалок.](http://the-hacker.ru/nethack/)
+
+#### IP
+* [IPv5 | Internet Stream Protocol (ST)](https://habr.com/ru/company/vasexperts/blog/686652/)
